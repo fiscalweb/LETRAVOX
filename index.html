@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211536">
+  <title>Letravox — Encontre músicas, artistas e clipes</title>
+  <meta name="description" content="Pesquise músicas e artistas, assista a clipes do YouTube e descubra novidades musicais no Letravox.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://SEU-USUARIO.github.io/letravox/">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"Letravox","url":"https://SEU-USUARIO.github.io/letravox/","potentialAction":{"@type":"SearchAction","target":"https://SEU-USUARIO.github.io/letravox/?q={search_term_string}","query-input":"required name=search_term_string"}}
+  </script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="./" aria-label="Letravox início"><span class="brand-icon">♫</span><span>letra<span class="brand-accent">vox</span></span></a>
+  <span class="tagline">Sua música. Sua conexão.</span>
+  <a class="top-link" href="#achadinhos">Achadinhos da Shopita <span>↗</span></a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <p class="eyebrow">MÚSICA, CLIPE E DESCOBERTAS</p>
+    <h1>Qual música está<br><span>na sua cabeça?</span></h1>
+    <p class="hero-copy">Pesquise pelo nome da música ou do artista e encontre um vídeo para assistir.</p>
+    <form id="searchForm" class="searchbar">
+      <span class="search-symbol" aria-hidden="true">⌕</span>
+      <input id="searchInput" type="search" placeholder="Digite uma música ou cantor..." autocomplete="off" aria-label="Nome da música ou cantor">
+      <button type="submit">Buscar <span>→</span></button>
+    </form>
+    <p class="search-hint">Ex.: Evidências, Roberto Carlos, Marília Mendonça...</p>
+  </section>
+
+  <section class="content-section music-section" id="resultado">
+    <div class="section-heading">
+      <div><p class="eyebrow purple">LETRAVOX PLAYER</p><h2>Sua música, em um só lugar</h2></div>
+      <span class="live-pill"><i></i> Busca musical</span>
+    </div>
+    <div id="status" class="status">Pesquise uma música ou artista para carregar um clipe do YouTube.</div>
+    <div class="player-layout">
+      <div class="video-card">
+        <div id="videoFrame" class="video-frame empty-video">
+          <div class="play-orb">▶</div>
+          <strong>Seu próximo clipe começa aqui</strong>
+          <span>Use a busca acima para encontrar um vídeo.</span>
+        </div>
+        <div class="video-caption"><span class="youtube-mark">▶</span><div><strong id="videoTitle">Letravox no YouTube</strong><small id="videoChannel">Vídeos relacionados à sua pesquisa</small></div></div>
+      </div>
+      <aside class="lyrics-card">
+        <div class="lyrics-head"><span class="lyrics-icon">♫</span><div><h3>Letra da música</h3><p>Conteúdo autorizado</p></div></div>
+        <div id="lyricsContent" class="lyrics-content">
+          <div class="lyrics-note">♪</div>
+          <strong>A letra aparece aqui</strong>
+          <p>Depois de encontrar a música, este espaço poderá mostrar a letra quando houver uma fonte licenciada ou autorização dos titulares dos direitos.</p>
+        </div>
+        <a id="youtubeSearchLink" class="text-link" href="https://www.youtube.com/" target="_blank" rel="noopener">Abrir YouTube <span>↗</span></a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="shop-section" id="achadinhos">
+    <div class="shop-heading">
+      <div class="shop-title-icon">🛍️</div>
+      <div><p class="eyebrow orange">VITRINE DE AFILIADOS</p><h2>Achadinhos da Shopita</h2><p>Ofertas selecionadas na Shopee</p></div>
+      <span class="shop-count">10 achadinhos</span>
+    </div>
+    <div class="carousel-shell">
+      <button class="carousel-arrow prev" id="prevProducts" aria-label="Produtos anteriores">‹</button>
+      <div class="product-track" id="productTrack" aria-label="Produtos da Shopee"></div>
+      <button class="carousel-arrow next" id="nextProducts" aria-label="Próximos produtos">›</button>
+    </div>
+    <div class="carousel-foot"><span>← Arraste para ver os produtos →</span><span class="affiliate-note">Links de afiliado · podemos receber comissão</span></div>
+  </section>
+
+  <section class="seo-section">
+    <div class="seo-icon">♪</div>
+    <div><p class="eyebrow purple">DESCUBRA NO LETRAVOX</p><h2>Encontre seu próximo som favorito</h2><p>Pesquise por título ou artista para localizar vídeos musicais no YouTube. O Letravox reúne a busca, o player e uma vitrine de produtos em uma experiência simples para celular e computador.</p></div>
+  </section>
+</main>
+
+<footer><a class="brand footer-brand" href="./"><span class="brand-icon">♫</span><span>letra<span class="brand-accent">vox</span></span></a><p>© <span id="year"></span> Letravox. Conteúdo de terceiros pertence aos seus respectivos titulares.</p><div><a href="privacidade.html">Privacidade</a><a href="sobre.html">Sobre</a></div></footer>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
