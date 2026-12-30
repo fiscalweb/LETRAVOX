@@ -2,41 +2,78 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#25005e">
-<title>Letravox — Músicas que encantam!</title>
-<meta name="description" content="Pesquise músicas e artistas, encontre clipes no YouTube e descubra os Achadinhos da Shopita no Letravox.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#24104d">
+<meta name="description" content="letraVox — encontre músicas, clipes e descubra ofertas.">
+<title>letraVox — Música que conecta</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="header" id="inicio">
-  <a class="logo" href="#inicio"><span class="logo-play">▶</span><span class="logo-word">Letra<span>vox</span><small>Músicas que encantam!</small></span></a>
-  <nav aria-label="Navegação"><a class="active" href="#inicio">⌂<small>Início</small></a><a href="#musica">♫<small>Músicas</small></a><a href="#letra">★<small>Favoritas</small></a><a href="#achadinhos">♧<small>Achadinhos</small></a><a href="#rodape">⚙<small>Sobre</small></a></nav>
+<header class="top">
+  <a class="brand" href="#inicio" aria-label="letraVox início"><span class="brand-mark">♫</span><span>letra<span class="accent">Vox</span><small>Música que conecta</small></span></a>
+  <nav><a href="#inicio">Início</a><a href="#achadinhos">Achadinhos</a><a href="#musica">Músicas</a></nav>
 </header>
-<main>
-  <form id="searchForm" class="search">
-    <span class="magnify">⌕</span><input id="query" type="search" placeholder="Digite o nome da música ou do cantor..." aria-label="Pesquisar música ou cantor" autocomplete="off">
-    <button type="submit">⌕ <span>Pesquisar</span></button>
-  </form>
-
-  <section id="achadinhos" class="shop">
-    <div class="shop-banner"><div class="bag">S</div><div><h1>Achadinhos da <em>Shopita</em></h1><p>Ofertas incríveis para você!</p></div><b class="ten">10 produtos</b></div>
-    <div class="products-wrap"><button class="arrow left" id="prev" aria-label="Anterior">‹</button><div class="products" id="products"></div><button class="arrow right" id="next" aria-label="Próximo">›</button></div>
-    <div class="shop-note">Confira preço, fotos e disponibilidade atualizados no anúncio da Shopee.</div>
-    <a class="store" href="https://collshp.com/rogeriop.silva149?view=storefront" target="_blank" rel="noopener sponsored"><strong>♧ &nbsp;Ver toda a minha loja na Shopee →</strong><small>Compre com segurança e aproveite as melhores ofertas!</small></a>
+<main id="inicio">
+  <section class="hero">
+    <div class="eyebrow">♫ SEU UNIVERSO MUSICAL</div>
+    <h1>Encontre a música.<br><span>Sinta a emoção.</span></h1>
+    <p>Pesquise pelo nome da música ou do cantor e encontre o clipe no YouTube.</p>
+    <form id="searchForm" class="search">
+      <span class="search-icon">⌕</span>
+      <input id="query" type="search" value="Evidências - Chitãozinho e Xororó" placeholder="Digite o nome da música ou do cantor..." aria-label="Nome da música ou cantor">
+      <button type="submit">Pesquisar <b>→</b></button>
+    </form>
+    <div class="search-note" id="searchStatus">Sua próxima música começa aqui.</div>
   </section>
 
-  <section class="youtube section" id="musica">
-    <div class="section-title"><h2><span class="yt-icon">▶</span> YouTube</h2><a id="openYoutube" href="https://www.youtube.com/" target="_blank" rel="noopener">▶ &nbsp;Assistir no YouTube</a></div>
-    <div class="video" id="video"><div class="video-empty"><div class="big-play">▶</div><h3>Seu clipe aparece aqui</h3><p>Pesquise uma música ou artista na barra acima.</p></div></div>
-    <p class="video-caption" id="videoCaption" role="status">Digite o nome de uma música ou cantor para procurar vídeos no YouTube.</p>
+  <section class="shop-section" id="achadinhos">
+    <div class="shop-head">
+      <div class="shop-logo">S</div>
+      <div><span class="mini-label">OFERTAS E ACHADINHOS</span><h2>Vitrine <em>Shopee</em></h2><p>Produtos selecionados na minha loja</p></div>
+      <span class="live"><i></i> VITRINE EM DESTAQUE</span>
+    </div>
+    <a class="promo-window" href="https://collshp.com/rogeriop.silva149?view=storefront" target="_blank" rel="noopener sponsored" aria-label="Abrir minha loja Shopee">
+      <div class="promo-track">
+        <img src="assets/shop-1.webp" alt="Produtos da vitrine Shopee">
+        <img src="assets/shop-2.webp" alt="Produtos da vitrine Shopee">
+        <img src="assets/shop-3.webp" alt="Produtos da vitrine Shopee">
+        <img src="assets/shop-4.webp" alt="Produtos da vitrine Shopee">
+        <img src="assets/shop-1.webp" alt="Produtos da vitrine Shopee">
+        <img src="assets/shop-2.webp" alt="Produtos da vitrine Shopee">
+      </div>
+      <span class="promo-hint">TOQUE PARA VER AS OFERTAS ↗</span>
+    </a>
+    <a class="store-link" href="https://collshp.com/rogeriop.silva149?view=storefront" target="_blank" rel="noopener sponsored">🛍️ Visitar minha loja na Shopee <span>→</span></a>
+    <p class="affiliate-note">Ao comprar pelos links da vitrine, você será direcionado à loja Shopee.</p>
   </section>
 
-  <section class="lyrics section" id="letra">
-    <div class="section-title"><h2>♫ &nbsp;Letra da Música</h2><button id="copyLyrics" class="copy" type="button">▣ &nbsp;Copiar Letra</button></div>
-    <div class="lyrics-box" id="lyricsBox"><strong>A letra da música aparecerá aqui</strong><p>Pesquise uma música acima. Para mostrar letras completas, o Letravox precisará de uma fonte licenciada ou autorização dos titulares dos direitos autorais.</p></div>
+  <section class="music-section" id="musica">
+    <div class="section-heading"><div><span class="mini-label">AGORA TOCANDO</span><h2>Seu momento musical</h2></div><span class="equalizer"><i></i><i></i><i></i><i></i></span></div>
+    <div class="music-grid">
+      <article class="video-card">
+        <div class="card-top"><strong><span class="youtube-mark">▶</span> Clipe no YouTube</strong><a id="openYoutube" href="https://www.youtube.com/results?search_query=Evid%C3%AAncias+Chit%C3%A3ozinho+e+Xoror%C3%B3" target="_blank" rel="noopener">Abrir no YouTube ↗</a></div>
+        <div class="video-frame" id="videoFrame">
+          <div class="video-placeholder"><div class="play-symbol">▶</div><h3>Seu vídeo aparecerá aqui</h3><p>Pesquise uma música para começar.</p></div>
+        </div>
+        <div class="video-meta"><strong id="videoTitle">Evidências — Chitãozinho & Xororó</strong><span id="videoChannel">Faça uma pesquisa para encontrar o clipe.</span></div>
+      </article>
+      <article class="lyrics-card">
+        <div class="lyrics-head"><div><span class="mini-label">ACOMPANHE</span><h2>♫ Letra da música</h2></div><span class="lyrics-icon">Aa</span></div>
+        <div id="lyricsContent" class="lyrics-content">
+          <div class="lyrics-note">🎵</div>
+          <h3>Evidências</h3>
+          <p class="artist">Chitãozinho & Xororó</p>
+          <div class="lyrics-divider"></div>
+          <p class="lyrics-info">A letra completa é protegida por direitos autorais. Para exibi-la aqui, conecte uma plataforma de letras licenciada ou obtenha autorização dos titulares.</p>
+          <a id="lyricsSearch" href="https://www.google.com/search?q=Evid%C3%AAncias+Chit%C3%A3ozinho+e+Xoror%C3%B3+letra" target="_blank" rel="noopener">Consultar a letra ↗</a>
+        </div>
+      </article>
+    </div>
   </section>
+  <section class="bottom-banner"><span>♫</span><div><strong>A música aproxima pessoas.</strong><small>Encontre, ouça e aproveite o seu som favorito.</small></div></section>
 </main>
-<footer class="player" id="rodape"><div class="disc">♫</div><div class="player-text"><strong>Ouça suas músicas favoritas</strong><small>Deixe a música tocar e aproveite!</small></div><div class="controls"><span class="player-hint">Escolha um vídeo acima para reproduzir</span></div></footer>
-<script src="config.js"></script><script src="script.js"></script>
-</body></html>
+<footer><span class="footer-brand">letra<span>Vox</span></span><span>© 2026 letraVox · Música que conecta</span><a href="https://collshp.com/rogeriop.silva149?view=storefront" target="_blank" rel="noopener sponsored">Minha loja Shopee ↗</a></footer>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

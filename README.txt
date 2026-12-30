@@ -1,23 +1,39 @@
-LETRAVOX ROXO — PACOTE CORRIGIDO COM 10 PRODUTOS
+LETRAVOX — ARQUIVOS PARA GITHUB PAGES
 
-PUBLICAR NO GITHUB PAGES
-1. Extraia este ZIP.
-2. Envie TODOS os arquivos e a pasta assets diretamente para a raiz do repositório letravox.
-3. Em Settings > Pages, selecione Deploy from a branch, branch main (ou principal) e pasta / (root).
-4. Aguarde a publicação e atualize o site.
+O ZIP contém:
+- index.html
+- style.css
+- script.js
+- config.js
+- assets/ (4 capturas reais da vitrine Shopee que estavam disponíveis na biblioteca)
 
-ACHADINHOS DA SHOPITA
-- Os 10 produtos e os 10 links de afiliado do ZIP original foram preservados.
-- Há cinco fotos reais recuperadas dos arquivos disponíveis: kit lavagem, maiô, lingerie, roçadeira e bolsas.
-- Para os outros cinco produtos, o cartão abre o link correto da Shopee e orienta a ver as fotos no anúncio. Não foram inventadas fotos nem repetidas imagens.
-- Preços são os que constavam no ZIP original e podem mudar; confirme no anúncio.
+COMO PUBLICAR
+1. Extraia o ZIP.
+2. No repositório GitHub do site, envie os arquivos e a pasta assets para a RAIZ.
+3. Abra Settings > Pages.
+4. Em Build and deployment, escolha Deploy from a branch.
+5. Selecione sua branch (main ou principal) e a pasta /(root). Salve.
+6. Aguarde o GitHub Pages publicar.
 
-YOUTUBE
-1. Abra config.js no GitHub.
-2. Substitua COLE_SUA_NOVA_CHAVE_AQUI por uma NOVA chave da YouTube Data API v3.
-3. Revogue a chave anterior, que apareceu na conversa/captura.
-4. Ative YouTube Data API v3 e restrinja a chave por HTTP referrer ao domínio do site e por API à YouTube Data API v3.
-5. Sem a chave, a pesquisa ainda prepara o link de resultados do YouTube; com a chave válida, o vídeo poderá aparecer incorporado automaticamente.
+PESQUISA E VÍDEO DO YOUTUBE
+A pesquisa automática usa YouTube Data API v3. Para ativar:
+1. Abra https://console.cloud.google.com/
+2. Crie ou selecione um projeto.
+3. Ative YouTube Data API v3.
+4. Crie uma API key.
+5. Abra config.js e substitua COLE_SUA_CHAVE_AQUI pela chave.
+6. Restrinja a chave ao domínio do seu site e à YouTube Data API v3.
+Sem a chave, o site abre a pesquisa do YouTube pelo link, mas não incorpora automaticamente o primeiro resultado.
 
-LETRAS
-O site não busca letras completas porque é necessário usar uma fonte licenciada ou ter autorização dos titulares dos direitos autorais.
+AUTOPLAY
+O player solicita reprodução automática sem som (mute=1), porque navegadores geralmente bloqueiam autoplay com áudio. A pessoa pode ativar o som no próprio player.
+
+LETRAS DAS MÚSICAS
+A página apresenta o nome da música, artista e um link para consultar a letra. Ela NÃO copia letras completas protegidas por direitos autorais. Para mostrar letras completas dentro do site, é necessário integrar um fornecedor licenciado ou obter autorização dos titulares.
+
+VITRINE SHOPEE
+A faixa animada utiliza quatro capturas reais da vitrine que estavam disponíveis entre os arquivos anteriores. Ao tocar na faixa ou no botão, o visitante abre:
+https://collshp.com/rogeriop.silva149?view=storefront
+
+OBSERVAÇÃO
+As quatro imagens são capturas da vitrine, não quatro vídeos individuais. A animação dá movimento contínuo à apresentação. Confirme se deseja substituir essas capturas por fotos individuais dos dez produtos antes de divulgar o site.

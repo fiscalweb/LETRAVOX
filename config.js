@@ -1,4 +1,11 @@
-/* Cole aqui uma NOVA chave da YouTube Data API v3.
-   A chave anterior apareceu na conversa: revogue-a e crie outra.
-   Restrinja por HTTP referrer ao domínio do GitHub Pages e à YouTube Data API v3. */
-window.LETRAVOX_CONFIG = { YOUTUBE_API_KEY: "COLE_SUA_NOVA_CHAVE_AQUI" };
+/*
+  CONFIGURAÇÃO DO YOUTUBE
+  1) Crie uma chave da YouTube Data API v3 no Google Cloud Console.
+  2) Ative "YouTube Data API v3" no projeto.
+  3) Cole a chave abaixo.
+  4) Restrinja a chave ao domínio do seu GitHub Pages e à API YouTube Data API v3.
+  A chave aparece no navegador porque o site é estático. Não use credenciais privadas.
+*/
+window.LETRAVOX_CONFIG = {
+  YOUTUBE_API_KEY: "COLE_SUA_CHAVE_AQUI"
+};
